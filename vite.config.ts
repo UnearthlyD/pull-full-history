@@ -13,5 +13,5 @@ export default defineConfig(({ mode }) => ({
         },
     },
     resolve: { conditions: ["cecilia-source", ...defaultClientConditions] },
-    plugins: [ceciliaPlugin({ entry: "src/renderer.tsx", zip: mode !== "development" })],
+    plugins: [ceciliaPlugin({ entry: "src/renderer.tsx", zip: mode !== "development" ? "dist/nr.pull-full-history.zip" : false })],
 }));
