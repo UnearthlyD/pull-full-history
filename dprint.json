@@ -1,0 +1,16 @@
+{
+    "indentWidth": 4,
+    "lineWidth": 140,
+    "typescript": {
+    },
+    "json": {
+    },
+    "excludes": [
+        "**/node_modules",
+        "**/*-lock.json"
+    ],
+    "plugins": [
+        "npm:@dprint/typescript@0.104.2",
+        "npm:@dprint/json@0.28.3"
+    ]
+}

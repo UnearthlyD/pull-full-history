@@ -1,0 +1,18 @@
+{
+    "$schema": "./node_modules/@acidify/cecilia-plugin-sdk/manifest.schema.json",
+    "apiVersion": 1,
+    "id": "nr.pull-full-history",
+    "name": "Pull full history",
+    "version": "0.0.1",
+    "renderer": "renderer.mjs",
+    "permissions": ["chat:read"],
+    "configSchema": {
+        "pageDelayMs": {
+            "type": "number",
+            "title": "Request interval per page (milliseconds)",
+            "description": "The wait time between pages when fetching history; 0 means no waiting.",
+            "default": 50,
+            "min": 0
+        }
+    }
+}

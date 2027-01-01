@@ -1,0 +1,2 @@
+minimumReleaseAgeExclude:
+  - "@acidify/cecilia-plugin-sdk"
